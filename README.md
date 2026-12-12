@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-suru-iha-suru-zekasi`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -14,7 +18,7 @@
 [![Lisans](https://img.shields.io/badge/LISANS-MIT-00E5FF?style=for-the-badge&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Sürüm](https://img.shields.io/badge/SURUM-v1.7.0-00E5FF?style=for-the-badge&logo=git&logoColor=white)](CHANGELOG.md)
 [![Testler](https://img.shields.io/badge/TESTLER-51%20GECTI-00E5FF?style=for-the-badge&logo=pytest&logoColor=white)](.github/workflows/ci.yml)
-[![Durum](https://img.shields.io/badge/SISTEM-OPERASYONEL-00E5FF?style=for-the-badge&logo=ros&logoColor=white)](https://github.com/bahattinyunus/teknofest_suru_iha)
+[![Durum](https://img.shields.io/badge/SISTEM-OPERASYONEL-00E5FF?style=for-the-badge&logo=ros&logoColor=white)](https://github.com/bahattinyunus/teknofest-suru-iha-suru-zekasi)
 [![Çerçeve](https://img.shields.io/badge/CEKIRDEK-ROS2_HUMBLE-00E5FF?style=for-the-badge&logo=ros&logoColor=white)](https://docs.ros.org/en/humble/)
 [![Simülasyon](https://img.shields.io/badge/SIM-GAZEBO-00E5FF?style=for-the-badge&logo=gazebo&logoColor=white)](https://gazebosim.org/)
 [![Konteyner](https://img.shields.io/badge/KONTEYNER-DOCKER-00E5FF?style=for-the-badge&logo=docker&logoColor=white)](Dockerfile)
@@ -252,10 +256,10 @@ Sürü Simülasyonunu konteynerize edilmiş bir ortamda başlatın:
 
 ```bash
 # Depoyu klonlayın
-git clone https://github.com/bahattinyunus/teknofest_suru_iha.git
+git clone https://github.com/bahattinyunus/teknofest-suru-iha-suru-zekasi.git
 
 # Komuta Merkezine girin
-cd teknofest_suru_iha
+cd teknofest-suru-iha-suru-zekasi
 
 # Sürüyü konuşlandırın
 docker-compose up --build
